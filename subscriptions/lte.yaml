@@ -1,154 +1,167 @@
 # Xer0x-vless-hub Clash proxies
 proxies:
-  - name: "⚡ 🇺🇸 ~6.8Mbps Xer0x-01"
+  - name: "⚡ 🇺🇸 ~20.1Mbps Xer0x-01"
     type: vless
-    server: 172.234.156.119
-    port: 58737
-    uuid: 6bb9621d-3888-43df-b56f-63aa286e148f
-    tls: true
-    udp: true
-    servername: www.cloudflare.com
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU
-      short-id: 1f2519bb96e5589c
-    flow: xtls-rprx-vision
-  - name: "⚡ 🇨🇦 ~6.3Mbps Xer0x-02"
-    type: vless
-    server: 104.17.147.22
+    server: 185.95.231.156
     port: 443
-    uuid: bf20cf5a-30c1-4022-9bcb-ba798ad51531
+    uuid: 1f8cf47a-b66a-4916-979f-26edfcf44eea
     tls: true
     udp: true
-    servername: wallweb7.pages.dev
+    servername: www.apple.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: 8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To
+      short-id: a3a578ab
+    flow: xtls-rprx-vision
+  - name: "⚡ 🇺🇸 Xer0x-02"
+    type: vless
+    server: 104.26.6.255
+    port: 2087
+    uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+    tls: true
+    udp: true
+    servername: proxytunnel-aav.pages.dev
     client-fingerprint: chrome
     skip-cert-verify: false
     network: ws
     ws-opts:
       path: /
       headers:
-        Host: wallweb7.pages.dev
-  - name: "⚡ 🇪🇸 Xer0x-03"
+        Host: proxytunnel-aav.pages.dev
+  - name: "⚡ 🇺🇸 Xer0x-03"
+    type: vless
+    server: 104.16.253.6
+    port: 8443
+    uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+    tls: true
+    udp: true
+    servername: proxytunnel-4nv.pages.dev
+    client-fingerprint: chrome
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: proxytunnel-4nv.pages.dev
+  - name: "⚡ 🇺🇦 Xer0x-04"
+    type: vless
+    server: 45.135.235.255
+    port: 443
+    uuid: a299e0aa-1613-476b-b488-8ee8337d9ae1
+    tls: true
+    udp: true
+    servername: worker3.voxili9688.workers.dev
+    client-fingerprint: firefox
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /HGCmKaXbRNqpZqMv
+      headers:
+        Host: worker3.voxili9688.workers.dev
+  - name: "⚡ 🇺🇸 Xer0x-05"
+    type: vless
+    server: 104.19.57.92
+    port: 443
+    uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+    tls: true
+    udp: true
+    servername: proxytunnel-e5i.pages.dev
+    client-fingerprint: chrome
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: proxytunnel-e5i.pages.dev
+  - name: "⚡ 🇨🇦 Xer0x-06"
+    type: vless
+    server: 162.159.135.234
+    port: 2096
+    uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+    tls: true
+    udp: true
+    servername: vp9.1145678.xyz
+    client-fingerprint: chrome
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /thread/list
+      headers:
+        Host: vp9.1145678.xyz
+  - name: "⚡ 🇺🇸 ~65.6Mbps Xer0x-07"
+    type: vless
+    server: 38.91.101.196
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    tls: true
+    udp: true
+    servername: cloudflare.com
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    flow: xtls-rprx-vision
+  - name: "⚡ 🇺🇸 Xer0x-08"
+    type: vless
+    server: 104.18.45.247
+    port: 2096
+    uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+    tls: true
+    udp: true
+    servername: proxytunnel-1th.pages.dev
+    client-fingerprint: chrome
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: proxytunnel-1th.pages.dev
+  - name: "⚡ 🇺🇸 Xer0x-09"
+    type: vless
+    server: 104.17.140.203
+    port: 443
+    uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+    tls: true
+    udp: true
+    servername: proxytunnel-9yi.pages.dev
+    client-fingerprint: chrome
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: proxytunnel-9yi.pages.dev
+  - name: "⚡ 🇪🇸 Xer0x-10"
     type: vless
     server: 185.18.250.2
     port: 443
-    uuid: 167d7768-2f0a-4f9d-86e0-81514362c189
+    uuid: e7678bcb-be0c-4275-aa1d-6298324a003e
     tls: true
     udp: true
-    servername: worker3.biwir20896.workers.dev
-    client-fingerprint: chrome
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: /LF5LdoZelHLG07nl
-      headers:
-        Host: worker3.biwir20896.workers.dev
-  - name: "⚡ 🇺🇸 ~67Mbps Xer0x-04"
-    type: vless
-    server: 169.40.42.90
-    port: 443
-    uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-    tls: true
-    udp: true
-    servername: yahoo.com
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-      short-id: c39cc7310a
-    flow: xtls-rprx-vision
-  - name: "⚡ 🇺🇸 ~14.8Mbps Xer0x-05"
-    type: vless
-    server: 2.24.124.64
-    port: 443
-    uuid: 719b9354-45e2-4718-8709-d965b64554db
-    tls: true
-    udp: true
-    servername: www.cloudflare.com
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: zpXR6Y36C8qUCIVk2p_j8C9KGeBk5xisLw66j3WFOls
-      short-id: 9f1fc5a631ef3126
-    flow: xtls-rprx-vision
-  - name: "⚡ 🇺🇸 ~40.6Mbps Xer0x-06"
-    type: vless
-    server: 38.128.66.32
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    tls: true
-    udp: true
-    servername: cloudflare.com
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-    flow: xtls-rprx-vision
-  - name: "⚡ 🇨🇦 ~12.3Mbps Xer0x-07"
-    type: vless
-    server: 188.114.98.0
-    port: 443
-    uuid: b69cf773-da16-486e-afce-a45b94f998b3
-    tls: true
-    udp: true
-    servername: senflarelink-node-c43.pages.dev
-    client-fingerprint: ios
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: /flow=
-      headers:
-        Host: senflarelink-node-c43.pages.dev
-  - name: "⚡ 🇨🇦 ~57.8Mbps Xer0x-08"
-    type: vless
-    server: 66.70.179.198
-    port: 2053
-    uuid: 54e63e71-e69e-4955-ad51-20b8dcb23587
-    tls: true
-    udp: true
-    servername: www.google.com
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU
-      short-id: d9706edfd06bbdd1
-  - name: "⚡ 🇺🇸 ~43.5Mbps Xer0x-09"
-    type: vless
-    server: 154.40.137.87
-    port: 443
-    uuid: 48b0e993-c3a4-4f7e-a771-36c64095fb0e
-    tls: true
-    udp: true
-    servername: www.apple.com
+    servername: worker3.cidayo573832.workers.dev
     client-fingerprint: firefox
-    reality-opts:
-      public-key: 6f45-R8BVMbqU6BUjTTw-edUuD-Ec3IFVu9jlL-f-ng
-      short-id: 93923204863bd5bd
-    flow: xtls-rprx-vision
-  - name: "⚡ 🇺🇸 ~55.8Mbps Xer0x-10"
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /ZSwEHuFy9lC7zgDp
+      headers:
+        Host: worker3.cidayo573832.workers.dev
+  - name: "⚡ 🇪🇸 Xer0x-11"
     type: vless
-    server: 169.40.42.202
+    server: 185.18.250.2
     port: 443
-    uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+    uuid: 5b20b66b-5e7e-4c00-a3b0-ce5de8611c4d
     tls: true
     udp: true
-    servername: yahoo.com
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-      short-id: c39cc7310a
-    flow: xtls-rprx-vision
-  - name: "⚡ 🇺🇸 ~34.9Mbps Xer0x-11"
-    type: vless
-    server: 38.121.43.108
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    tls: true
-    udp: true
-    servername: cloudflare.com
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-    flow: xtls-rprx-vision
-  - name: "⚡ 🇺🇸 ~3Mbps Xer0x-12"
+    servername: worker3.simax49258.workers.dev
+    client-fingerprint: firefox
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /6q9UJmS2CckAEFb1
+      headers:
+        Host: worker3.simax49258.workers.dev
+  - name: "⚡ 🇺🇸 ~15.7Mbps Xer0x-12"
     type: vless
     server: 169.40.42.168
     port: 443
@@ -161,166 +174,104 @@ proxies:
       public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
       short-id: c39cc7310a
     flow: xtls-rprx-vision
-  - name: "⚡ 🇺🇸 ~28.7Mbps Xer0x-13"
+  - name: "⚡ 🇺🇸 ~2.2Mbps Xer0x-13"
     type: vless
-    server: 74.208.55.79
-    port: 2053
-    uuid: b52f332a-b1d6-4f65-bfd2-3c3568f68ca0
+    server: 45.144.112.55
+    port: 443
+    uuid: d65cc14c-f53f-4fe2-b262-97856601319c
     tls: true
     udp: true
-    servername: www.apple.com
+    servername: yahoo.com
     client-fingerprint: chrome
     reality-opts:
-      public-key: uJFFIQoLQDAx8qUhwptf0Z1ZyO6qukNTo9b1asj1Wk0
-      short-id: 792f4a18f25a3fdb
-  - name: "⚡ 🇺🇸 ~10.4Mbps Xer0x-14"
+      public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+      short-id: c39cc7310a
+    flow: xtls-rprx-vision
+  - name: "⚡ 🇺🇸 Xer0x-14"
     type: vless
-    server: 172.67.203.51
-    port: 443
-    uuid: 50414e45-4c5f-5a45-5553-9e1ac30cd7dd
+    server: 172.66.1.216
+    port: 2053
+    uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
     tls: true
     udp: true
-    servername: 0czr0xeduuns.klzgveeoumws.workers.dev
-    client-fingerprint: firefox
+    servername: proxytunnel-2sf.pages.dev
+    client-fingerprint: chrome
     skip-cert-verify: false
     network: ws
     ws-opts:
-      path: /stream/PANEL_ZEUS/9e1ac30cd7dd
+      path: /
       headers:
-        Host: 0czr0xeduuns.klzgveeoumws.workers.dev
-  - name: "🔵 🇺🇸 ~17.1Mbps Xer0x-16"
+        Host: proxytunnel-2sf.pages.dev
+  - name: "⚡ 🇺🇸 Xer0x-15"
     type: vless
-    server: 195.123.240.65
+    server: 172.64.146.28
+    port: 8443
+    uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+    tls: true
+    udp: true
+    servername: proxytunnel-960.pages.dev
+    client-fingerprint: chrome
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: proxytunnel-960.pages.dev
+  - name: "⚡ 🇨🇦 ~61.6Mbps Xer0x-16"
+    type: vless
+    server: 185.194.29.177
     port: 443
-    uuid: ce18d0eb-5c71-41f9-96e5-1632e22456e4
+    uuid: 40af2e3c-2db0-45fe-9612-f05a76b1cafd
+    tls: true
+    udp: true
+    servername: www.hornbach.de
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: fB9Et0wHPMI61I3Y4UiS_0WmXoNYF7slrm9tLxKIRWs
+      short-id: 916f4eab
+    network: xhttp
+  - name: "⚡ 🇺🇸 ~33.5Mbps Xer0x-17"
+    type: vless
+    server: 38.83.114.83
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    tls: true
+    udp: true
+    servername: cloudflare.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    flow: xtls-rprx-vision
+  - name: "⚡ 🇺🇸 ~20.5Mbps Xer0x-18"
+    type: vless
+    server: 38.145.220.193
+    port: 443
+    uuid: 07a4351f-f5c8-4739-b70a-f76c08c9c9a0
     tls: true
     udp: true
     servername: www.cloudflare.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY
+      short-id: 446efed1ff571486
+    flow: xtls-rprx-vision
+  - name: "🔵 🇳🇱 ~16.7Mbps Xer0x-20"
+    type: vless
+    server: 94.183.181.71
+    port: 443
+    uuid: 1a4ffbbd-3665-4f86-b042-ceabda851829
+    tls: true
+    udp: true
+    servername: quartzpine.hobbybroken.com
     client-fingerprint: firefox
     reality-opts:
-      public-key: StPbcmBuzpuYUfa4oZ5SI3Bq1OSF_-oU1vp2AcyvQVE
-      short-id: 19296c9f1bf9c7b1
+      public-key: 0MOg9pueCEfWFtWyApFIes43xBZSqrc1L3kbEQYOllY
+      short-id: 5bc0f9a0d5fd2c7c
     flow: xtls-rprx-vision
-  - name: "🔵 🇳🇱 ~17.2Mbps Xer0x-17"
+  - name: "🔵 🇨🇭 ~12Mbps Xer0x-21"
     type: vless
-    server: 89.124.99.206
-    port: 443
-    uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-    tls: true
-    udp: true
-    servername: nl3.nfnpx.online
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I
-      short-id: 76fcb5564b425e62
-    flow: xtls-rprx-vision
-  - name: "🔵 🇩🇪 ~17.6Mbps Xer0x-18"
-    type: vless
-    server: 93.123.101.198
-    port: 443
-    uuid: a346c521-7a7f-452b-9356-a4893feb5982
-    tls: true
-    udp: true
-    servername: de14-r.bankai.party
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: FWitre1jinQR7qz5HQ0q2Q4Gg9xA9B0SyizCziN7Ch0
-      short-id: ""
-    flow: xtls-rprx-vision
-  - name: "🔵 🇬🇧 ~17.6Mbps Xer0x-19"
-    type: vless
-    server: 136.176.68.34
-    port: 443
-    uuid: dbf3f074-3b18-43f3-b82a-debd8c879c69
-    tls: true
-    udp: true
-    servername: www.apple.com
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: Jcm0TjP_kw-KmJoiG5EGyY5sQ9RGeqlX9Ajd3ZCnSAo
-      short-id: a6040129ad7f4b74
-    flow: xtls-rprx-vision
-  - name: "🔵 🇳🇱 ~20.5Mbps Xer0x-21"
-    type: vless
-    server: 94.183.221.207
-    port: 443
-    uuid: 86420b69-84f9-4726-ab17-fb0a7bc05d8f
-    tls: true
-    udp: true
-    servername: n3.fernstatic.com
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: LGj0rJ5R28CbD24VRc5nCpNg-2EMU85fmUZNdrZ6CWI
-      short-id: bc7b676b8ed7b300
-    network: xhttp
-  - name: "🔵 🇷🇺 ~20.9Mbps Xer0x-22"
-    type: vless
-    server: 185.178.208.140
-    port: 443
-    uuid: 23660041-3245-4df3-8906-e2dc22d141be
-    tls: true
-    udp: true
-    servername: vibedamn.ru
-    client-fingerprint: firefox
-    skip-cert-verify: false
-    network: xhttp
-  - name: "🔵 🇨🇦 Xer0x-23"
-    type: vless
-    server: 23.227.38.221
-    port: 443
-    uuid: 2c366360-0333-4738-9423-6d5b378e3594
-    tls: true
-    udp: true
-    servername: eeeccc.ttttlefjljl.xyz
-    client-fingerprint: chrome
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: /images
-      headers:
-        Host: eeeccc.ttttlefjljl.xyz
-  - name: "🔵 🇫🇷 ~18.4Mbps Xer0x-25"
-    type: vless
-    server: 194.122.84.180
-    port: 443
-    uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-    tls: true
-    udp: true
-    servername: fr3.starmy.store
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: 7KmX7ziCeEfp7FL1KrkPToi8LCI3HdVMq3C30_BZdj0
-      short-id: ee91aef543760cea
-    flow: xtls-rprx-vision
-  - name: "🔵 🇩🇪 ~15.7Mbps Xer0x-27"
-    type: vless
-    server: 152.53.182.222
-    port: 8443
-    uuid: 9e42c913-9d18-46ba-8017-93bcd6fce6c2
-    tls: true
-    udp: true
-    servername: www.github.com
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU
-      short-id: 10e6b484e4ec
-    flow: xtls-rprx-vision
-  - name: "🔵 🇳🇱 Xer0x-28"
-    type: vless
-    server: 85.10.147.85
-    port: 443
-    uuid: 159f66ab-622a-4760-9b41-3e4b6be8736f
-    tls: true
-    udp: true
-    servername: vk.ru
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: 0fJjHaM598JLiE4O9esOI71L2kbend4mid_FxgVEfmA
-      short-id: 7c41e6ab7c162a95
-    flow: xtls-rprx-vision
-  - name: "🔵 🇨🇭 ~14.4Mbps Xer0x-29"
-    type: vless
-    server: 186.190.215.12
+    server: 186.190.215.47
     port: 52014
     uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
     tls: true
@@ -331,20 +282,33 @@ proxies:
       public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
       short-id: d4b7e8c1a9f2b3e5
     flow: xtls-rprx-vision
-  - name: "🔵 🇩🇪 ~11Mbps Xer0x-30"
+  - name: "🔵 🇫🇮 ~11.6Mbps Xer0x-22"
     type: vless
-    server: 82.118.19.153
+    server: 31.77.138.5
     port: 443
-    uuid: adcaa148-7c66-4282-a81a-99ec8afa029d
+    uuid: 55ba7b31-b0eb-4362-9c9b-fc53b0a53fab
     tls: true
     udp: true
-    servername: www.cloudflare.com
-    client-fingerprint: chrome
+    servername: fi1.setlocation.top
+    client-fingerprint: firefox
     reality-opts:
-      public-key: Tiuy8om5Lk0pWL95-8LaFFTwH0vbURVMoOkaW9xGaiE
-      short-id: 670ed9f350bd8ee0
+      public-key: A_h5ecRXxMPMJwSqT3Wzcs93TZrRmv1Wkb-9daHzngU
+      short-id: 8223daaa6d035100
     flow: xtls-rprx-vision
-  - name: "🔵 🇳🇱 ~17.6Mbps Xer0x-31"
+  - name: "🔵 🇩🇪 ~7.7Mbps Xer0x-24"
+    type: vless
+    server: 31.56.18.99
+    port: 443
+    uuid: 0ef68b29-266e-4e0a-b935-eaa02975a439
+    tls: true
+    udp: true
+    servername: play.cloudconsole.ru
+    client-fingerprint: safari
+    reality-opts:
+      public-key: RtoBkG8dr6pam2Z7bskxQxSlw17C1pDfzYeafDo2nG8
+      short-id: d16188300cd57a53
+    flow: xtls-rprx-vision
+  - name: "🔵 🇳🇱 ~16.5Mbps Xer0x-25"
     type: vless
     server: 148.135.208.211
     port: 8443
@@ -355,113 +319,198 @@ proxies:
     client-fingerprint: chrome
     skip-cert-verify: false
     network: xhttp
-  - name: "🔵 🇳🇱 ~3.2Mbps Xer0x-32"
+  - name: "🔵 🇸🇪 ~14.1Mbps Xer0x-26"
     type: vless
-    server: 94.228.169.99
-    port: 443
-    uuid: 0e9f8f09-0750-4d49-ad76-715d8efc6682
+    server: 138.199.55.246
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
     tls: true
     udp: true
-    servername: www.google.com
-    client-fingerprint: chrome
+    servername: cloudflare.com
+    client-fingerprint: edge
     reality-opts:
-      public-key: 8cphZkFT7iEEJXiTO-30BkwnQ1yQSOfcz-9sco-rMng
-      short-id: 70e62276c8cbe1e4
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
     flow: xtls-rprx-vision
-  - name: "🔵 🇳🇴 ~16.8Mbps Xer0x-33"
+  - name: "🔵 🇳🇱 ~14.6Mbps Xer0x-27"
     type: vless
-    server: 91.217.206.61
-    port: 443
-    uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+    server: 148.135.208.211
+    port: 30455
+    uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
     tls: true
     udp: true
-    servername: no2.starmy.store
+    servername: edge.148-135-208-211.sslip.io
     client-fingerprint: chrome
-    reality-opts:
-      public-key: dKvUWTu7FLs8g46_N_-FSMeGd9OWBFH3x9NrS71bNFM
-      short-id: e956f10dc81ca4e0
-    flow: xtls-rprx-vision
-  - name: "🔵 🇳🇴 ~16.8Mbps Xer0x-34"
+    skip-cert-verify: false
+    network: xhttp
+  - name: "🔴 🇳🇱 ~16.1Mbps Xer0x-28"
     type: vless
-    server: 185.181.61.35
+    server: 148.135.208.211
+    port: 30448
+    uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
+    tls: true
+    udp: true
+    servername: edge.148-135-208-211.sslip.io
+    client-fingerprint: chrome
+    skip-cert-verify: false
+    network: xhttp
+  - name: "🔴 🇪🇪 ~15.7Mbps Xer0x-29"
+    type: vless
+    server: 89.125.13.161
     port: 8443
-    uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-    tls: true
-    udp: true
-    servername: no1.nfnpx.online
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: 0umbNTMuKSeaTCDhINV7qSjDVagQtDcXMt1wXoz9TzQ
-      short-id: 80658c8c412c90a1
-    flow: xtls-rprx-vision
-  - name: "🔵 🇵🇱 ~4.4Mbps Xer0x-35"
-    type: vless
-    server: 48.103.203.13
-    port: 20443
-    uuid: 37c7d34e-5a84-42e5-bd1f-88c5452c21af
-    tls: true
-    udp: true
-    servername: plh.rawivpn.com
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: lXrqRfJ5ZvhpST2GUvhLLAGTaAkIQqV-4qLYuO9620E
-      short-id: b3acdce4e71e4082
-    flow: xtls-rprx-vision
-  - name: "🔵 🇳🇱 ~16.1Mbps Xer0x-36"
-    type: vless
-    server: 50.7.169.243
-    port: 443
-    uuid: 33f3c1ee-f026-4f3f-bed3-8c7c01de8a96
-    tls: true
-    udp: true
-    servername: user.betust.net
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: TXP6hQVE4PdXDEdDk2k_5_f92jcOKZ15Fuw14jCJTQg
-      short-id: c1064ddb
-    flow: xtls-rprx-vision
-  - name: "🔵 🇵🇱 ~14.4Mbps Xer0x-37"
-    type: vless
-    server: 144.31.4.91
-    port: 443
-    uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-    tls: true
-    udp: true
-    servername: pl2.nfnpx.online
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
-      short-id: c47eebaddf019503
-    flow: xtls-rprx-vision
-  - name: "🔴 🇫🇮 ~11.4Mbps Xer0x-38"
-    type: vless
-    server: 31.77.138.5
-    port: 443
     uuid: 55ba7b31-b0eb-4362-9c9b-fc53b0a53fab
     tls: true
     udp: true
-    servername: fi1.setlocation.top
+    servername: ee1.setlocation.top
     client-fingerprint: chrome
     reality-opts:
-      public-key: A_h5ecRXxMPMJwSqT3Wzcs93TZrRmv1Wkb-9daHzngU
-      short-id: 8223daaa6d035100
-    flow: xtls-rprx-vision
-  - name: "🔴 🇵🇱 ~12.8Mbps Xer0x-39"
+      public-key: 8kxKr4wsOvuLmNXQFdtPqKwtIA-zX2nvrZ2ro_nMTVA
+      short-id: 14605d12bfd95119
+    network: xhttp
+  - name: "🔴 🇫🇮 ~16.4Mbps Xer0x-30"
     type: vless
-    server: 217.60.33.145
-    port: 443
-    uuid: d4c62396-4c5c-4c0f-9864-535c9acf6729
+    server: 109.122.195.183
+    port: 25565
+    uuid: 06fcc3c9-1853-4eaa-8ba4-de6b9a798939
     tls: true
     udp: true
-    servername: api.edge-sync.cloud
+    servername: www.pinterest.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: SH1_0D6JE-K7bwRHK8vQGfFWv19R9vTH9IBrFm-VfWo
+      short-id: fdf99d671c6af0
+    network: xhttp
+  - name: "🔴 🇳🇱 ~8.6Mbps Xer0x-31"
+    type: vless
+    server: 148.135.208.211
+    port: 30454
+    uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
+    tls: true
+    udp: true
+    servername: edge.148-135-208-211.sslip.io
+    client-fingerprint: chrome
+    skip-cert-verify: false
+    network: xhttp
+  - name: "🔴 🇳🇱 ~21.4Mbps Xer0x-33"
+    type: vless
+    server: 72.57.78.170
+    port: 443
+    uuid: 30371d35-af2a-4ed4-a7c7-d45a03a37a4d
+    tls: true
+    udp: true
+    servername: www.samsung.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: AzPKg6bNSyxN9wWNYPbYKtxbh6z4OxyryhNoa_U-u2Y
+      short-id: fced7dc1d1f38b1e
+    network: xhttp
+  - name: "🔴 🇵🇱 ~15.5Mbps Xer0x-34"
+    type: vless
+    server: 80.47.20.4
+    port: 443
+    uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+    tls: true
+    udp: true
+    servername: images.happylumenplot.org
     client-fingerprint: firefox
     reality-opts:
-      public-key: KomBlaIzXD_zSx3zwotdOjwPdfFe42WgaCLthURLSS8
-      short-id: 43229e7d04bc5b6e
-    network: xhttp
-  - name: "🔴 🇩🇪 Xer0x-40"
+      public-key: rJX1BTUJa7hJtmw2W_KqqI0S6wlE5kJqPUWEGceQe0A
+      short-id: 24fc9fbbc46338ea
+    network: grpc
+    grpc-opts:
+      grpc-service-name: media.v2.ObjectService
+  - name: "🔴 🇳🇱 ~15.9Mbps Xer0x-37"
     type: vless
-    server: 91.107.188.129
+    server: 148.135.208.211
+    port: 30450
+    uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
+    tls: true
+    udp: true
+    servername: edge.148-135-208-211.sslip.io
+    client-fingerprint: chrome
+    skip-cert-verify: false
+    network: xhttp
+  - name: "🔴 🇫🇷 ~7.3Mbps Xer0x-38"
+    type: vless
+    server: 145.223.68.58
+    port: 443
+    uuid: edb50d20-2d3e-4c1e-8a75-a17168a89aa5
+    tls: true
+    udp: true
+    servername: www.cloudflare.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: qc2DcqT9zPPZr6ePZ7ukxACWrYhRNIBjDIjCK7veyQg
+      short-id: a44ff7d2e80213c2
+    flow: xtls-rprx-vision
+    network: raw
+  - name: "🔴 🇩🇪 ~13.3Mbps Xer0x-39"
+    type: vless
+    server: 153.56.231.190
+    port: 443
+    uuid: 3f726ef3-1385-4715-9ca8-f3513c687240
+    tls: true
+    udp: true
+    servername: 3312eax.fi20.nodegate.club
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: Hbx0qgK7c4tZRCeMw5zSGIuDPUxuheA5wy2DF0uwEmc
+      short-id: cb695ffa6f1d4924
+    network: xhttp
+  - name: "🔴 🇰🇿 ~13.7Mbps Xer0x-40"
+    type: vless
+    server: 196.198.111.236
+    port: 8443
+    uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+    tls: true
+    udp: true
+    servername: 6b128932-v4.cervantes.org.uk
+    client-fingerprint: chrome
+    skip-cert-verify: false
+    flow: xtls-rprx-vision
+  - name: "🔴 🇩🇪 ~13.2Mbps Xer0x-41"
+    type: vless
+    server: 45.9.120.46
+    port: 443
+    uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
+    tls: true
+    udp: true
+    servername: 0028c4x.il1.safetunn.shop
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 5D7jMzwiQMNopsV1w_bitFWo5cqdHcmNpHjpMFcwwBU
+      short-id: f391858b92a10bb6
+    network: xhttp
+  - name: "🔴 🇷🇴 ~11.9Mbps Xer0x-42"
+    type: vless
+    server: 187.54.9.19
+    port: 443
+    uuid: cb15d665-b66a-4f22-bbd8-30ba79356e0c
+    tls: true
+    udp: true
+    servername: ro.static-s3.org
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: b7LoNCPHVQSt6ZXHMDasUiZDQGaxem1_0JR832Fisyg
+      short-id: 1fc0086b06f0c819
+    flow: xtls-rprx-vision
+    network: raw
+  - name: "🔴 🇷🇺 ~2.8Mbps Xer0x-43"
+    type: vless
+    server: 185.178.208.140
+    port: 443
+    uuid: c63fbb55-fe82-482c-9b87-7d250ac58a39
+    tls: true
+    udp: true
+    servername: cubeland.top
+    client-fingerprint: firefox
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /api/v2/client/session/connect
+  - name: "🔴 🇺🇸 ~11.9Mbps Xer0x-44"
+    type: vless
+    server: 104.26.14.111
     port: 2083
     uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
     tls: true
@@ -472,167 +521,24 @@ proxies:
     network: ws
     ws-opts:
       path: /
-  - name: "🔴 🇩🇪 ~17.3Mbps Xer0x-41"
+      headers:
+        Host: site.check-looks.space
+  - name: "🔴 🇺🇸 ~12.3Mbps Xer0x-45"
     type: vless
-    server: 2.27.69.151
-    port: 443
-    uuid: dfcaf0b8-9391-4707-bc39-27f9f0ddc93b
+    server: 104.24.9.103
+    port: 2083
+    uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
     tls: true
     udp: true
-    servername: cavestory.one
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: ZmVLwJu10iPSm16Mk_1n1cFmCPx3LDl1G06ATfxx2Sc
-      short-id: 44ad4a50
-    network: xhttp
-  - name: "🔴 🇪🇪 ~14.8Mbps Xer0x-42"
-    type: vless
-    server: 89.125.13.161
-    port: 8443
-    uuid: 55ba7b31-b0eb-4362-9c9b-fc53b0a53fab
-    tls: true
-    udp: true
-    servername: ee1.setlocation.top
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: 8kxKr4wsOvuLmNXQFdtPqKwtIA-zX2nvrZ2ro_nMTVA
-      short-id: 14605d12bfd95119
-    network: xhttp
-  - name: "🔴 🇮🇹 ~13.9Mbps Xer0x-43"
-    type: vless
-    server: 82.118.16.189
-    port: 443
-    uuid: 29f178f7-f96f-46ba-8fc0-bbcd690ba788
-    tls: true
-    udp: true
-    servername: www.cloudflare.com
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: zmo2VkZkfjh2kWjaRghXUs39ImQo87LmPhjvzbX3yB4
-      short-id: 1e9a49dd374c1191
-    flow: xtls-rprx-vision
-  - name: "🔴 🇩🇪 Xer0x-44"
-    type: vless
-    server: vde.b.qaz.it.com
-    port: 9543
-    uuid: 1863d809-4d9e-4b5b-bbdf-7b3ed14aaf56
-    tls: true
-    udp: true
-    servername: storage.yandexcloud.net
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
-      short-id: 123abcdf
-    flow: xtls-rprx-vision
-  - name: "🔴 🇦🇪 ~13.9Mbps Xer0x-45"
-    type: vless
-    server: 144.31.130.140
-    port: 443
-    uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-    tls: true
-    udp: true
-    servername: ae1.nfnpx.online
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: nvdzu8ldQpQG4mvSQO9qOaePyHmaezdqB7VI80y4sFo
-      short-id: eda3fdbedf69a6a3
-    flow: xtls-rprx-vision
-  - name: "🔴 🇫🇮 ~14.7Mbps Xer0x-46"
-    type: vless
-    server: 31.77.138.5
-    port: 8443
-    uuid: 55ba7b31-b0eb-4362-9c9b-fc53b0a53fab
-    tls: true
-    udp: true
-    servername: fi1.setlocation.top
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: _vM-bkfP3LPoYxXcsg7xvvbmohVc_8lE4g1k2M1AzgA
-      short-id: f0a8d9cb118ebeac
-    network: xhttp
-  - name: "🔴 🇵🇱 ~13.3Mbps Xer0x-47"
-    type: vless
-    server: 201.58.190.223
-    port: 443
-    uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-    tls: true
-    udp: true
-    servername: lesson7.schoolpizorbz.xyz
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: GOhYUjECeb39wHy3zMCWD60tuP2cV3cbONurnmo5TQE
-      short-id: 2e3656d5425ca623
-    flow: xtls-rprx-vision
-  - name: "🔴 🇳🇱 ~5.2Mbps Xer0x-50"
-    type: vless
-    server: 94.228.222.89
-    port: 443
-    uuid: 792adb6f-cf3d-0001-92a7-018295ec24e6
-    tls: true
-    udp: true
-    servername: key-master-saver.com
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
-      short-id: 1c3e8241a8743df9
-    flow: xtls-rprx-vision
-  - name: "🔴 🇷🇺 Xer0x-51"
-    type: vless
-    server: 196.240.125.18
-    port: 8443
-    uuid: f961f022-999a-4ab0-b875-d19c03ad2c1c
-    tls: true
-    udp: true
-    servername: api-v1-6b0eb825.vmagnum.win
-    client-fingerprint: firefox
-    skip-cert-verify: false
-    flow: xtls-rprx-vision
-  - name: "🔴 🇳🇱 Xer0x-52"
-    type: vless
-    server: 167.17.70.66
-    port: 443
-    uuid: 364D2D52-E61E-4E52-80EC-2BC6BDF15349
-    tls: true
-    udp: true
-    servername: fr-free.fastestrelay.com
+    servername: site.check-looks.space
     client-fingerprint: chrome
     skip-cert-verify: false
     network: ws
     ws-opts:
-      path: /700gvl
+      path: /
       headers:
-        Host: fr-free.fastestrelay.com
-  - name: "🔴 🇸🇪 ~11.7Mbps Xer0x-53"
-    type: vless
-    server: 136.148.213.89
-    port: 443
-    uuid: 400a220c-4092-4a6c-96e5-55d63d88eb67
-    tls: true
-    udp: true
-    servername: 0ec80ag.se-p1.hopnode.icu
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: Rxmpro2h5fhYWMyOvmf_Wo-EcjVixCThdZAJwsstOE8
-      short-id: 95f0026670f74aee
-    network: grpc
-    grpc-opts:
-      grpc-service-name: cc7ad600b3af
-  - name: "🔴 🇩🇪 Xer0x-54"
-    type: vless
-    server: 152.234.226.27
-    port: 12659
-    uuid: 5ef1660b-695e-439c-afe1-16bdbc868da3
-    tls: true
-    udp: true
-    servername: android.clients.google.com
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: L59_0w42wQeOIsPyHw2Tp_VY7tMMD46PY3RttzkfEFQ
-      short-id: 360e75a5ae
-    network: grpc
-    grpc-opts:
-      grpc-service-name: grpc_common11
-  - name: "🔴 🇺🇸 ~5.7Mbps Xer0x-55"
+        Host: site.check-looks.space
+  - name: "🔴 🇺🇸 ~6Mbps Xer0x-46"
     type: vless
     server: 172.64.150.205
     port: 2083
@@ -647,24 +553,9 @@ proxies:
       path: /
       headers:
         Host: site.check-looks.space
-  - name: "🔴 🇨🇦 ~7.2Mbps Xer0x-56"
+  - name: "🔴 🇺🇸 ~6.4Mbps Xer0x-47"
     type: vless
-    server: 172.67.74.177
-    port: 2083
-    uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-    tls: true
-    udp: true
-    servername: site.check-looks.space
-    client-fingerprint: chrome
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: site.check-looks.space
-  - name: "🔴 🇺🇸 Xer0x-57"
-    type: vless
-    server: 104.17.145.43
+    server: 172.64.150.13
     port: 2083
     uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
     tls: true
@@ -677,20 +568,7 @@ proxies:
       path: /
       headers:
         Host: site.check-looks.space
-  - name: "🔴 🇷🇺 Xer0x-58"
-    type: vless
-    server: 185.178.208.140
-    port: 443
-    uuid: 4746edeb-a879-4f9d-aea6-890e927d202a
-    tls: true
-    udp: true
-    servername: cubeland.top
-    client-fingerprint: firefox
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: /api/v2/client/session/connect
-  - name: "🔴 🇷🇺 ~1.7Mbps Xer0x-59"
+  - name: "🔴 🇷🇺 ~1.6Mbps Xer0x-48"
     type: vless
     server: 185.178.208.140
     port: 443
@@ -703,22 +581,34 @@ proxies:
     network: ws
     ws-opts:
       path: /api/v2/client/session/connect
-  - name: "🔴 🇺🇸 ~6.2Mbps Xer0x-60"
+  - name: "🔴 🇩🇪 Xer0x-49"
     type: vless
-    server: 129.153.71.28
-    port: 28863
-    uuid: b3a15df4-c8ad-4e98-b427-7a679aee2b18
+    server: 153.56.231.249
+    port: 443
+    uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
     tls: true
     udp: true
-    servername: 8n9qi6t-owl.gevc9s4n60cc3wzcmwhjyezydpmbchocxp.workers.dev
+    servername: b1fca7g.pl11.hopnode.icu
     client-fingerprint: chrome
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: "/@Marisa_kristifp=chrome"
-      headers:
-        Host: 8n9qi6t-owl.gevc9s4n60cc3wzcmwhjyezydpmbchocxp.workers.dev
-  - name: "🔴 🇧🇬 ~12Mbps Xer0x-61"
+    reality-opts:
+      public-key: IbrCHP5QoxtZUsiQ52wbZ2HRJqDLD5WErUHSFzCNWAQ
+      short-id: 761e084bfa7e0c78
+    network: grpc
+    grpc-opts:
+      grpc-service-name: 9de69a52a650
+  - name: "🔴 🇵🇱 ~13.7Mbps Xer0x-50"
+    type: vless
+    server: 91.92.49.236
+    port: 443
+    uuid: f321f73f-9e3f-4fed-a1a2-fa557e5de0f9
+    tls: true
+    udp: true
+    servername: waw2.projectcube.tech
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: ClG6fvriBTK8donGsTlKusJ0dwRCgVDDTAGzAtZzJDY
+      short-id: 0194fcff4c551692
+  - name: "🔴 🇧🇬 ~3.1Mbps Xer0x-51"
     type: vless
     server: 170.168.43.28
     port: 443
@@ -731,34 +621,57 @@ proxies:
       public-key: vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA
       short-id: c8ac2d3510a3907b
     flow: xtls-rprx-vision
-  - name: "🔴 🇯🇵 ~9.4Mbps Xer0x-62"
+  - name: "🔴 🇷🇺 ~2.1Mbps Xer0x-52"
     type: vless
-    server: 38.207.136.179
+    server: 185.178.208.140
     port: 443
-    uuid: aadf7985-9cc4-456b-b8ec-7cdd7d5f11a6
+    uuid: 4746edeb-a879-4f9d-aea6-890e927d202a
     tls: true
     udp: true
-    servername: www.apple.com
-    client-fingerprint: safari
-    reality-opts:
-      public-key: qU5Hj4zl68gH-PoXoM8mFW0Ow0HT0xbxsbwgk5aQ0Co
-      short-id: e60808a5876b245d
-    flow: xtls-rprx-vision
-    network: raw
-  - name: "🔴 🇷🇺 Xer0x-63"
+    servername: cubeland.top
+    client-fingerprint: firefox
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /api/v2/client/session/connect
+  - name: "🔴 🇪🇸 ~8.6Mbps Xer0x-53"
     type: vless
-    server: 13.143.137.15
-    port: 31011
-    uuid: 400a220c-4092-4a6c-96e5-55d63d88eb67
+    server: 195.96.132.231
+    port: 2053
+    uuid: 40af2e3c-2db0-45fe-9612-f05a76b1cafd
     tls: true
     udp: true
-    servername: a7e9803d2255.j.cloudfront.hls.ttvnw.net
+    servername: www.hornbach.de
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: fB9Et0wHPMI61I3Y4UiS_0WmXoNYF7slrm9tLxKIRWs
+      short-id: 916f4eab
+    flow: xtls-rprx-vision
+  - name: "🔴 🇹🇷 ~9Mbps Xer0x-54"
+    type: vless
+    server: 206.1.96.127
+    port: 443
+    uuid: fdfd03d4-ba56-477d-b76d-ed7076a8f747
+    tls: true
+    udp: true
+    servername: efdbect.de2.nodegate.club
     client-fingerprint: firefox
     reality-opts:
-      public-key: VMqtrdG6WWEfhmlAWTJAc3LEGCEdFq2V_Y-axewGZik
-      short-id: 2ca519018b29c299
+      public-key: yeXTH-kmORnUK1fPkXOa1yI8VkFmGPHd0Zdrc051cTc
+      short-id: ed7319f5ae27a88a
     flow: xtls-rprx-vision
-  - name: "🔴 🇸🇪 ~12.9Mbps Xer0x-64"
+  - name: "🔴 🇷🇺 Xer0x-56"
+    type: vless
+    server: 48.102.213.255
+    port: 443
+    uuid: 9a14a0b0-fe92-4d5e-aeb6-2367c8440207
+    tls: true
+    udp: true
+    servername: ru1.meowcat.me
+    client-fingerprint: firefox
+    skip-cert-verify: false
+    network: xhttp
+  - name: "🔴 🇸🇪 ~10.4Mbps Xer0x-57"
     type: vless
     server: 138.124.86.230
     port: 48115
@@ -766,59 +679,73 @@ proxies:
     tls: true
     udp: true
     servername: 138-124-86-230.sslip.io
-    client-fingerprint: chrome
+    client-fingerprint: firefox
     skip-cert-verify: false
     network: grpc
     grpc-opts:
       grpc-service-name: 138-124-86-230-sslip-io
-  - name: "🔴 🇩🇪 Xer0x-65"
+  - name: "🔴 🇨🇱 ~11.7Mbps Xer0x-59"
     type: vless
-    server: 45.145.56.134
-    port: 443
-    uuid: 881ae950-6a86-491e-aa90-7087d243637c
+    server: 155.181.43.62
+    port: 60702
+    uuid: 4193ba00-4edd-4d44-a36d-def1ef0b5b47
     tls: true
     udp: true
-    servername: de5.omgcloud.ru
+    servername: www.cloudflare.com
     client-fingerprint: chrome
-    skip-cert-verify: false
-    network: grpc
-    grpc-opts:
-      grpc-service-name: ""
-  - name: "🔴 🇷🇺 Xer0x-67"
+    reality-opts:
+      public-key: U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU
+      short-id: 1f2519bb96e5589c
+    flow: xtls-rprx-vision
+  - name: "🔴 🇷🇺 ~10.6Mbps Xer0x-60"
     type: vless
-    server: 91.214.78.40
-    port: 443
-    uuid: 8e8f0cab-c7c1-4a13-bf66-95794e83f796
+    server: 168.113.142.147
+    port: 2443
+    uuid: ab7e41c5-ebdf-441a-b2d6-aa0ce324f519
     tls: true
     udp: true
-    servername: bb4.qwesoewd.com
+    servername: m2.mincreaft.com
     client-fingerprint: firefox
     reality-opts:
-      public-key: frDU46O58gLkjyYRamocuxhcKaUOYs6xotR41WdzGSU
-      short-id: a2c5f5b0
-    flow: xtls-rprx-vision
-  - name: "🔴 🇫🇮 ~2.2Mbps Xer0x-68"
+      public-key: CyYVfyGKVDNDlRvXNYS_vzzT_DBOqrQllOaPXmNWMgI
+      short-id: 0cadd9592aeca56b
+    network: xhttp
+  - name: "🔴 🇰🇿 Xer0x-62"
     type: vless
-    server: 46.62.152.237
-    port: 8009
-    uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
+    server: 196.198.111.212
+    port: 8443
+    uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
     tls: true
     udp: true
-    servername: hy.cksurge.ir
+    servername: 6b128932-v4.cervantes.org.uk
     client-fingerprint: edge
     skip-cert-verify: false
-  - name: "🔴 🇩🇪 ~6.8Mbps Xer0x-69"
+    flow: xtls-rprx-vision
+  - name: "🔴 🇳🇱 ~9.4Mbps Xer0x-63"
     type: vless
-    server: 9.247.23.243
-    port: 443
-    uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+    server: 150.251.143.236
+    port: 8443
+    uuid: a6730fb5-a88f-4e9d-992d-e11d19c370d9
     tls: true
     udp: true
-    servername: crops-video.download
+    servername: oxaeprivett.ru
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: 8UHlz5Ih6x8v2_3-d63cHDxI2HwoAbJIwOzNqunY9Uc
+      short-id: fbcbe39a1765a63d
+    flow: xtls-rprx-vision
+  - name: "🔴 🇫🇮 ~3.3Mbps Xer0x-64"
+    type: vless
+    server: 13.143.194.151
+    port: 443
+    uuid: 896ff149-c3cf-4cb7-96ab-eab4f5559650
+    tls: true
+    udp: true
+    servername: edge-938e08.cdn-edge-cache.art
     client-fingerprint: firefox
     reality-opts:
-      public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-      short-id: ""
+      public-key: dxCQnOekn14riFxt3vdwDNydvW47FsmwFG6BJ2mUgEg
+      short-id: 01f09219c8006c81
     flow: xtls-rprx-vision
 proxy-groups:
   - name: "LTE Auto"
@@ -827,133 +754,121 @@ proxy-groups:
     interval: 300
     tolerance: 50
     proxies:
-      - "⚡ 🇺🇸 ~6.8Mbps Xer0x-01"
-      - "⚡ 🇨🇦 ~6.3Mbps Xer0x-02"
-      - "⚡ 🇪🇸 Xer0x-03"
-      - "⚡ 🇺🇸 ~67Mbps Xer0x-04"
-      - "⚡ 🇺🇸 ~14.8Mbps Xer0x-05"
-      - "⚡ 🇺🇸 ~40.6Mbps Xer0x-06"
-      - "⚡ 🇨🇦 ~12.3Mbps Xer0x-07"
-      - "⚡ 🇨🇦 ~57.8Mbps Xer0x-08"
-      - "⚡ 🇺🇸 ~43.5Mbps Xer0x-09"
-      - "⚡ 🇺🇸 ~55.8Mbps Xer0x-10"
-      - "⚡ 🇺🇸 ~34.9Mbps Xer0x-11"
-      - "⚡ 🇺🇸 ~3Mbps Xer0x-12"
-      - "⚡ 🇺🇸 ~28.7Mbps Xer0x-13"
-      - "⚡ 🇺🇸 ~10.4Mbps Xer0x-14"
-      - "🔵 🇺🇸 ~17.1Mbps Xer0x-16"
-      - "🔵 🇳🇱 ~17.2Mbps Xer0x-17"
-      - "🔵 🇩🇪 ~17.6Mbps Xer0x-18"
-      - "🔵 🇬🇧 ~17.6Mbps Xer0x-19"
-      - "🔵 🇳🇱 ~20.5Mbps Xer0x-21"
-      - "🔵 🇷🇺 ~20.9Mbps Xer0x-22"
-      - "🔵 🇨🇦 Xer0x-23"
-      - "🔵 🇫🇷 ~18.4Mbps Xer0x-25"
-      - "🔵 🇩🇪 ~15.7Mbps Xer0x-27"
-      - "🔵 🇳🇱 Xer0x-28"
-      - "🔵 🇨🇭 ~14.4Mbps Xer0x-29"
-      - "🔵 🇩🇪 ~11Mbps Xer0x-30"
-      - "🔵 🇳🇱 ~17.6Mbps Xer0x-31"
-      - "🔵 🇳🇱 ~3.2Mbps Xer0x-32"
-      - "🔵 🇳🇴 ~16.8Mbps Xer0x-33"
-      - "🔵 🇳🇴 ~16.8Mbps Xer0x-34"
-      - "🔵 🇵🇱 ~4.4Mbps Xer0x-35"
-      - "🔵 🇳🇱 ~16.1Mbps Xer0x-36"
-      - "🔵 🇵🇱 ~14.4Mbps Xer0x-37"
-      - "🔴 🇫🇮 ~11.4Mbps Xer0x-38"
-      - "🔴 🇵🇱 ~12.8Mbps Xer0x-39"
-      - "🔴 🇩🇪 Xer0x-40"
-      - "🔴 🇩🇪 ~17.3Mbps Xer0x-41"
-      - "🔴 🇪🇪 ~14.8Mbps Xer0x-42"
-      - "🔴 🇮🇹 ~13.9Mbps Xer0x-43"
-      - "🔴 🇩🇪 Xer0x-44"
-      - "🔴 🇦🇪 ~13.9Mbps Xer0x-45"
-      - "🔴 🇫🇮 ~14.7Mbps Xer0x-46"
-      - "🔴 🇵🇱 ~13.3Mbps Xer0x-47"
-      - "🔴 🇳🇱 ~5.2Mbps Xer0x-50"
-      - "🔴 🇷🇺 Xer0x-51"
-      - "🔴 🇳🇱 Xer0x-52"
-      - "🔴 🇸🇪 ~11.7Mbps Xer0x-53"
-      - "🔴 🇩🇪 Xer0x-54"
-      - "🔴 🇺🇸 ~5.7Mbps Xer0x-55"
-      - "🔴 🇨🇦 ~7.2Mbps Xer0x-56"
-      - "🔴 🇺🇸 Xer0x-57"
-      - "🔴 🇷🇺 Xer0x-58"
-      - "🔴 🇷🇺 ~1.7Mbps Xer0x-59"
-      - "🔴 🇺🇸 ~6.2Mbps Xer0x-60"
-      - "🔴 🇧🇬 ~12Mbps Xer0x-61"
-      - "🔴 🇯🇵 ~9.4Mbps Xer0x-62"
-      - "🔴 🇷🇺 Xer0x-63"
-      - "🔴 🇸🇪 ~12.9Mbps Xer0x-64"
-      - "🔴 🇩🇪 Xer0x-65"
-      - "🔴 🇷🇺 Xer0x-67"
-      - "🔴 🇫🇮 ~2.2Mbps Xer0x-68"
-      - "🔴 🇩🇪 ~6.8Mbps Xer0x-69"
+      - "⚡ 🇺🇸 ~20.1Mbps Xer0x-01"
+      - "⚡ 🇺🇸 Xer0x-02"
+      - "⚡ 🇺🇸 Xer0x-03"
+      - "⚡ 🇺🇦 Xer0x-04"
+      - "⚡ 🇺🇸 Xer0x-05"
+      - "⚡ 🇨🇦 Xer0x-06"
+      - "⚡ 🇺🇸 ~65.6Mbps Xer0x-07"
+      - "⚡ 🇺🇸 Xer0x-08"
+      - "⚡ 🇺🇸 Xer0x-09"
+      - "⚡ 🇪🇸 Xer0x-10"
+      - "⚡ 🇪🇸 Xer0x-11"
+      - "⚡ 🇺🇸 ~15.7Mbps Xer0x-12"
+      - "⚡ 🇺🇸 ~2.2Mbps Xer0x-13"
+      - "⚡ 🇺🇸 Xer0x-14"
+      - "⚡ 🇺🇸 Xer0x-15"
+      - "⚡ 🇨🇦 ~61.6Mbps Xer0x-16"
+      - "⚡ 🇺🇸 ~33.5Mbps Xer0x-17"
+      - "⚡ 🇺🇸 ~20.5Mbps Xer0x-18"
+      - "🔵 🇳🇱 ~16.7Mbps Xer0x-20"
+      - "🔵 🇨🇭 ~12Mbps Xer0x-21"
+      - "🔵 🇫🇮 ~11.6Mbps Xer0x-22"
+      - "🔵 🇩🇪 ~7.7Mbps Xer0x-24"
+      - "🔵 🇳🇱 ~16.5Mbps Xer0x-25"
+      - "🔵 🇸🇪 ~14.1Mbps Xer0x-26"
+      - "🔵 🇳🇱 ~14.6Mbps Xer0x-27"
+      - "🔴 🇳🇱 ~16.1Mbps Xer0x-28"
+      - "🔴 🇪🇪 ~15.7Mbps Xer0x-29"
+      - "🔴 🇫🇮 ~16.4Mbps Xer0x-30"
+      - "🔴 🇳🇱 ~8.6Mbps Xer0x-31"
+      - "🔴 🇳🇱 ~21.4Mbps Xer0x-33"
+      - "🔴 🇵🇱 ~15.5Mbps Xer0x-34"
+      - "🔴 🇳🇱 ~15.9Mbps Xer0x-37"
+      - "🔴 🇫🇷 ~7.3Mbps Xer0x-38"
+      - "🔴 🇩🇪 ~13.3Mbps Xer0x-39"
+      - "🔴 🇰🇿 ~13.7Mbps Xer0x-40"
+      - "🔴 🇩🇪 ~13.2Mbps Xer0x-41"
+      - "🔴 🇷🇴 ~11.9Mbps Xer0x-42"
+      - "🔴 🇷🇺 ~2.8Mbps Xer0x-43"
+      - "🔴 🇺🇸 ~11.9Mbps Xer0x-44"
+      - "🔴 🇺🇸 ~12.3Mbps Xer0x-45"
+      - "🔴 🇺🇸 ~6Mbps Xer0x-46"
+      - "🔴 🇺🇸 ~6.4Mbps Xer0x-47"
+      - "🔴 🇷🇺 ~1.6Mbps Xer0x-48"
+      - "🔴 🇩🇪 Xer0x-49"
+      - "🔴 🇵🇱 ~13.7Mbps Xer0x-50"
+      - "🔴 🇧🇬 ~3.1Mbps Xer0x-51"
+      - "🔴 🇷🇺 ~2.1Mbps Xer0x-52"
+      - "🔴 🇪🇸 ~8.6Mbps Xer0x-53"
+      - "🔴 🇹🇷 ~9Mbps Xer0x-54"
+      - "🔴 🇷🇺 Xer0x-56"
+      - "🔴 🇸🇪 ~10.4Mbps Xer0x-57"
+      - "🔴 🇨🇱 ~11.7Mbps Xer0x-59"
+      - "🔴 🇷🇺 ~10.6Mbps Xer0x-60"
+      - "🔴 🇰🇿 Xer0x-62"
+      - "🔴 🇳🇱 ~9.4Mbps Xer0x-63"
+      - "🔴 🇫🇮 ~3.3Mbps Xer0x-64"
   - name: "LTE Manual"
     type: select
     proxies:
       - "LTE Auto"
-      - "⚡ 🇺🇸 ~6.8Mbps Xer0x-01"
-      - "⚡ 🇨🇦 ~6.3Mbps Xer0x-02"
-      - "⚡ 🇪🇸 Xer0x-03"
-      - "⚡ 🇺🇸 ~67Mbps Xer0x-04"
-      - "⚡ 🇺🇸 ~14.8Mbps Xer0x-05"
-      - "⚡ 🇺🇸 ~40.6Mbps Xer0x-06"
-      - "⚡ 🇨🇦 ~12.3Mbps Xer0x-07"
-      - "⚡ 🇨🇦 ~57.8Mbps Xer0x-08"
-      - "⚡ 🇺🇸 ~43.5Mbps Xer0x-09"
-      - "⚡ 🇺🇸 ~55.8Mbps Xer0x-10"
-      - "⚡ 🇺🇸 ~34.9Mbps Xer0x-11"
-      - "⚡ 🇺🇸 ~3Mbps Xer0x-12"
-      - "⚡ 🇺🇸 ~28.7Mbps Xer0x-13"
-      - "⚡ 🇺🇸 ~10.4Mbps Xer0x-14"
-      - "🔵 🇺🇸 ~17.1Mbps Xer0x-16"
-      - "🔵 🇳🇱 ~17.2Mbps Xer0x-17"
-      - "🔵 🇩🇪 ~17.6Mbps Xer0x-18"
-      - "🔵 🇬🇧 ~17.6Mbps Xer0x-19"
-      - "🔵 🇳🇱 ~20.5Mbps Xer0x-21"
-      - "🔵 🇷🇺 ~20.9Mbps Xer0x-22"
-      - "🔵 🇨🇦 Xer0x-23"
-      - "🔵 🇫🇷 ~18.4Mbps Xer0x-25"
-      - "🔵 🇩🇪 ~15.7Mbps Xer0x-27"
-      - "🔵 🇳🇱 Xer0x-28"
-      - "🔵 🇨🇭 ~14.4Mbps Xer0x-29"
-      - "🔵 🇩🇪 ~11Mbps Xer0x-30"
-      - "🔵 🇳🇱 ~17.6Mbps Xer0x-31"
-      - "🔵 🇳🇱 ~3.2Mbps Xer0x-32"
-      - "🔵 🇳🇴 ~16.8Mbps Xer0x-33"
-      - "🔵 🇳🇴 ~16.8Mbps Xer0x-34"
-      - "🔵 🇵🇱 ~4.4Mbps Xer0x-35"
-      - "🔵 🇳🇱 ~16.1Mbps Xer0x-36"
-      - "🔵 🇵🇱 ~14.4Mbps Xer0x-37"
-      - "🔴 🇫🇮 ~11.4Mbps Xer0x-38"
-      - "🔴 🇵🇱 ~12.8Mbps Xer0x-39"
-      - "🔴 🇩🇪 Xer0x-40"
-      - "🔴 🇩🇪 ~17.3Mbps Xer0x-41"
-      - "🔴 🇪🇪 ~14.8Mbps Xer0x-42"
-      - "🔴 🇮🇹 ~13.9Mbps Xer0x-43"
-      - "🔴 🇩🇪 Xer0x-44"
-      - "🔴 🇦🇪 ~13.9Mbps Xer0x-45"
-      - "🔴 🇫🇮 ~14.7Mbps Xer0x-46"
-      - "🔴 🇵🇱 ~13.3Mbps Xer0x-47"
-      - "🔴 🇳🇱 ~5.2Mbps Xer0x-50"
-      - "🔴 🇷🇺 Xer0x-51"
-      - "🔴 🇳🇱 Xer0x-52"
-      - "🔴 🇸🇪 ~11.7Mbps Xer0x-53"
-      - "🔴 🇩🇪 Xer0x-54"
-      - "🔴 🇺🇸 ~5.7Mbps Xer0x-55"
-      - "🔴 🇨🇦 ~7.2Mbps Xer0x-56"
-      - "🔴 🇺🇸 Xer0x-57"
-      - "🔴 🇷🇺 Xer0x-58"
-      - "🔴 🇷🇺 ~1.7Mbps Xer0x-59"
-      - "🔴 🇺🇸 ~6.2Mbps Xer0x-60"
-      - "🔴 🇧🇬 ~12Mbps Xer0x-61"
-      - "🔴 🇯🇵 ~9.4Mbps Xer0x-62"
-      - "🔴 🇷🇺 Xer0x-63"
-      - "🔴 🇸🇪 ~12.9Mbps Xer0x-64"
-      - "🔴 🇩🇪 Xer0x-65"
-      - "🔴 🇷🇺 Xer0x-67"
-      - "🔴 🇫🇮 ~2.2Mbps Xer0x-68"
-      - "🔴 🇩🇪 ~6.8Mbps Xer0x-69"
+      - "⚡ 🇺🇸 ~20.1Mbps Xer0x-01"
+      - "⚡ 🇺🇸 Xer0x-02"
+      - "⚡ 🇺🇸 Xer0x-03"
+      - "⚡ 🇺🇦 Xer0x-04"
+      - "⚡ 🇺🇸 Xer0x-05"
+      - "⚡ 🇨🇦 Xer0x-06"
+      - "⚡ 🇺🇸 ~65.6Mbps Xer0x-07"
+      - "⚡ 🇺🇸 Xer0x-08"
+      - "⚡ 🇺🇸 Xer0x-09"
+      - "⚡ 🇪🇸 Xer0x-10"
+      - "⚡ 🇪🇸 Xer0x-11"
+      - "⚡ 🇺🇸 ~15.7Mbps Xer0x-12"
+      - "⚡ 🇺🇸 ~2.2Mbps Xer0x-13"
+      - "⚡ 🇺🇸 Xer0x-14"
+      - "⚡ 🇺🇸 Xer0x-15"
+      - "⚡ 🇨🇦 ~61.6Mbps Xer0x-16"
+      - "⚡ 🇺🇸 ~33.5Mbps Xer0x-17"
+      - "⚡ 🇺🇸 ~20.5Mbps Xer0x-18"
+      - "🔵 🇳🇱 ~16.7Mbps Xer0x-20"
+      - "🔵 🇨🇭 ~12Mbps Xer0x-21"
+      - "🔵 🇫🇮 ~11.6Mbps Xer0x-22"
+      - "🔵 🇩🇪 ~7.7Mbps Xer0x-24"
+      - "🔵 🇳🇱 ~16.5Mbps Xer0x-25"
+      - "🔵 🇸🇪 ~14.1Mbps Xer0x-26"
+      - "🔵 🇳🇱 ~14.6Mbps Xer0x-27"
+      - "🔴 🇳🇱 ~16.1Mbps Xer0x-28"
+      - "🔴 🇪🇪 ~15.7Mbps Xer0x-29"
+      - "🔴 🇫🇮 ~16.4Mbps Xer0x-30"
+      - "🔴 🇳🇱 ~8.6Mbps Xer0x-31"
+      - "🔴 🇳🇱 ~21.4Mbps Xer0x-33"
+      - "🔴 🇵🇱 ~15.5Mbps Xer0x-34"
+      - "🔴 🇳🇱 ~15.9Mbps Xer0x-37"
+      - "🔴 🇫🇷 ~7.3Mbps Xer0x-38"
+      - "🔴 🇩🇪 ~13.3Mbps Xer0x-39"
+      - "🔴 🇰🇿 ~13.7Mbps Xer0x-40"
+      - "🔴 🇩🇪 ~13.2Mbps Xer0x-41"
+      - "🔴 🇷🇴 ~11.9Mbps Xer0x-42"
+      - "🔴 🇷🇺 ~2.8Mbps Xer0x-43"
+      - "🔴 🇺🇸 ~11.9Mbps Xer0x-44"
+      - "🔴 🇺🇸 ~12.3Mbps Xer0x-45"
+      - "🔴 🇺🇸 ~6Mbps Xer0x-46"
+      - "🔴 🇺🇸 ~6.4Mbps Xer0x-47"
+      - "🔴 🇷🇺 ~1.6Mbps Xer0x-48"
+      - "🔴 🇩🇪 Xer0x-49"
+      - "🔴 🇵🇱 ~13.7Mbps Xer0x-50"
+      - "🔴 🇧🇬 ~3.1Mbps Xer0x-51"
+      - "🔴 🇷🇺 ~2.1Mbps Xer0x-52"
+      - "🔴 🇪🇸 ~8.6Mbps Xer0x-53"
+      - "🔴 🇹🇷 ~9Mbps Xer0x-54"
+      - "🔴 🇷🇺 Xer0x-56"
+      - "🔴 🇸🇪 ~10.4Mbps Xer0x-57"
+      - "🔴 🇨🇱 ~11.7Mbps Xer0x-59"
+      - "🔴 🇷🇺 ~10.6Mbps Xer0x-60"
+      - "🔴 🇰🇿 Xer0x-62"
+      - "🔴 🇳🇱 ~9.4Mbps Xer0x-63"
+      - "🔴 🇫🇮 ~3.3Mbps Xer0x-64"
 rules:
   - MATCH,LTE Auto
